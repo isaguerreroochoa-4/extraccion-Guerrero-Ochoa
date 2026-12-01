@@ -1,0 +1,27 @@
+# PDFs (originales escaneados y cualquier PDF generado)
+*.pdf
+*.PDF
+
+# Audios
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.wma
+*.opus
+
+# Entorno de Python
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
