@@ -5,7 +5,7 @@ aistudio_sdk==0.3.9
 annotated-types==0.8.0
 anyio==4.16.0
 attrs==26.1.0
-av==19.0.2
+av==15.1.0
 bce-python-sdk==0.9.79
 certifi==2026.11.20
 cffi==2.1.1

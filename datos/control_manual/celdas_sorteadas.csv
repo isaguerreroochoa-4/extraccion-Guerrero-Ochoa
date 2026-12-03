@@ -1,0 +1,11 @@
+﻿id,csv,mes,fila,columna,valor_csv,pdf,pagina,cuadro,valor_escaneado,coincide,nota
+1,cuadro_conflictos_por_region.csv,2026-02,Piura,latente,1,reporte-264-2026-02-escaneado.pdf,1,N° 3,,,
+2,cuadro_conflictos_por_autoridad_tipo.csv,2025-09,Cultivo ilegal de coca,gobierno_local,0,reporte-259-2025-09-escaneado.pdf,2,N° 7,,,
+3,cuadro_conflictos_nuevos_por_mes.csv,2025-10,2025-06,casos_nuevos,4,reporte-260-2025-10-escaneado.pdf,2,N° 8,,,
+4,cuadro_conflictos_nuevos_por_mes.csv,2026-03,2025-10,casos_nuevos,11,reporte-265-2026-03-escaneado.pdf,2,N° 8,,,
+5,cuadro_muertos_heridos.csv,2026-07,Jimbe-Contaminación (Áncash),muertos_pnp_ffaa,0,reporte-269-2026-07-escaneado.pdf,5,N° 21,,,
+6,cuadro_conflictos_por_region.csv,2025-12,Huancavelica,total,4,reporte-262-2025-12-escaneado.pdf,1,N° 3,,,
+7,cuadro_conflictos_por_region.csv,2026-05,Ica,activo,1,reporte-267-2026-05-escaneado.pdf,1,N° 3,,,
+8,cuadro_socioambientales_por_actividad.csv,2026-03,Residuos y saneamiento,porcentaje,7.1,reporte-265-2026-03-escaneado.pdf,4,N° 17,,,
+9,cuadro_muertos_heridos.csv,2025-08,Huaripampa - Antamina (ÁNCASH).,heridos_pnp_ffaa,0,reporte-258-2025-08-escaneado.pdf,5,N° 21,,,
+10,cuadro_conflictos_por_tipo.csv,2026-03,Demarcación territorial,porcentaje,3.1,reporte-265-2026-03-escaneado.pdf,3,N° 15,,,

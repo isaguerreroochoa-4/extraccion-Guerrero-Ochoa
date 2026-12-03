@@ -1,0 +1,23 @@
+{
+ "audio": "cajamarca_radio-manantial-cutervo-91-9-fm.ogg",
+ "radio": "Radio Manantial - Cutervo 91.9 FM",
+ "provincia": "Cutervo",
+ "duracion_s": 298.2,
+ "idioma": "es",
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 110.9,
+   "texto": "Te fiel, a mí hacerte fiel",
+   "confianza_log": -0.733,
+   "prob_sin_voz": 0.114
+  },
+  {
+   "inicio": 110.9,
+   "fin": 111.9,
+   "texto": "Y está",
+   "confianza_log": -0.733,
+   "prob_sin_voz": 0.114
+  }
+ ]
+}

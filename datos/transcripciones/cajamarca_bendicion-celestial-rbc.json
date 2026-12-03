@@ -1,0 +1,240 @@
+{
+ "audio": "cajamarca_bendicion-celestial-rbc.aac",
+ "radio": "Bendicion Celestial-rbc",
+ "provincia": "Cajabamba",
+ "duracion_s": 308.5,
+ "idioma": "es",
+ "segmentos": [
+  {
+   "inicio": 30.2,
+   "fin": 51.2,
+   "texto": "Y en la bendición, vamos llevando 104.1 en la FN, te ven dice.",
+   "confianza_log": -0.6,
+   "prob_sin_voz": 0.434
+  },
+  {
+   "inicio": 51.2,
+   "fin": 73.3,
+   "texto": "RBC, una radio diferente.",
+   "confianza_log": -0.6,
+   "prob_sin_voz": 0.434
+  },
+  {
+   "inicio": 73.3,
+   "fin": 80.3,
+   "texto": "Atención Cajamarca, la tecnología en medicina natural ya llegó a nuestra región directamente desde Ecuador.",
+   "confianza_log": -0.6,
+   "prob_sin_voz": 0.434
+  },
+  {
+   "inicio": 80.3,
+   "fin": 87.2,
+   "texto": "Conoce Genvital, células madre, una nueva tecnología y medicina natural para cuidar tu",
+   "confianza_log": -0.162,
+   "prob_sin_voz": 0.77
+  },
+  {
+   "inicio": 87.2,
+   "fin": 92.9,
+   "texto": "salud y combatir enfermedades. Genvital y sus productos de células madre ayudan a",
+   "confianza_log": -0.162,
+   "prob_sin_voz": 0.77
+  },
+  {
+   "inicio": 92.9,
+   "fin": 98.8,
+   "texto": "curar y combatir enfermedades como cáncer, diabetes, gastritis, colesterol, herpes,",
+   "confianza_log": -0.162,
+   "prob_sin_voz": 0.77
+  },
+  {
+   "inicio": 98.8,
+   "fin": 104.5,
+   "texto": "artritis, Parkinson, estreñimiento, problemas de vesícula y hemorroides. Además de",
+   "confianza_log": -0.162,
+   "prob_sin_voz": 0.77
+  },
+  {
+   "inicio": 104.5,
+   "fin": 109.2,
+   "texto": "enfermedades que afectan al cerebro, pulmones, hígado, próstata y mucho más.",
+   "confianza_log": -0.162,
+   "prob_sin_voz": 0.77
+  },
+  {
+   "inicio": 109.2,
+   "fin": 116.3,
+   "texto": "Productos originales, efectivos e importados. Encuéntranos en Cajamarca, Vía de Vitamiento",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.677
+  },
+  {
+   "inicio": 116.3,
+   "fin": 124.5,
+   "texto": "Sur 1158, Libraría Cristiana, Ebenecer. En Zelendín, Jirón Marcelino González 429.",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.677
+  },
+  {
+   "inicio": 124.5,
+   "fin": 135.6,
+   "texto": "En San Marcos, Jirón Luna 152. En Cajabamba, Jirón Latorre 1110, Oficina RBC Radio 104.1 FM.",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.677
+  },
+  {
+   "inicio": 135.6,
+   "fin": 146.1,
+   "texto": "y en huamachuco Giron independencia 10 35 para consultas y pedidos llámanos al 987 679 985 o al",
+   "confianza_log": -0.312,
+   "prob_sin_voz": 0.617
+  },
+  {
+   "inicio": 146.1,
+   "fin": 156.3,
+   "texto": "966 152 9 21 gen vital células madre quieres tener buena salud y vivir más conoce y consume",
+   "confianza_log": -0.312,
+   "prob_sin_voz": 0.617
+  },
+  {
+   "inicio": 156.3,
+   "fin": 196.2,
+   "texto": "gen vital gen vital tecnología y medicina natural que ya está en caja marca ya llegó a caja",
+   "confianza_log": -0.312,
+   "prob_sin_voz": 0.617
+  },
+  {
+   "inicio": 196.2,
+   "fin": 202.6,
+   "texto": "Bamba, el producto más importante, células madre que tiene la capacidad única de regenerar",
+   "confianza_log": -0.224,
+   "prob_sin_voz": 0.792
+  },
+  {
+   "inicio": 202.6,
+   "fin": 208.6,
+   "texto": "tejidos y cura enfermedades producidas por el envejecimiento celular y es efectivo para",
+   "confianza_log": -0.224,
+   "prob_sin_voz": 0.792
+  },
+  {
+   "inicio": 208.6,
+   "fin": 216.3,
+   "texto": "artritis, rheumatoide, dolores, hinchazón y regides articular, enfermedades neuro generativas,",
+   "confianza_log": -0.224,
+   "prob_sin_voz": 0.792
+  },
+  {
+   "inicio": 216.3,
+   "fin": 223.9,
+   "texto": "Parkinson fibromialgia y neuropatía diabética, pérdida de la visión ceguera y carnosidad,",
+   "confianza_log": -0.224,
+   "prob_sin_voz": 0.792
+  },
+  {
+   "inicio": 223.9,
+   "fin": 230.0,
+   "texto": "Manchas arrugas, líneas de expresión, piel envejecida o envejecimiento prematuro, en",
+   "confianza_log": -0.181,
+   "prob_sin_voz": 0.821
+  },
+  {
+   "inicio": 230.0,
+   "fin": 236.9,
+   "texto": "premedades, inflamación, infección, neumonía, cáncer, asma, angina de pecho, arritmia,",
+   "confianza_log": -0.181,
+   "prob_sin_voz": 0.821
+  },
+  {
+   "inicio": 236.9,
+   "fin": 242.9,
+   "texto": "colesterol, triglicéridos, cirrosis, cáncer, hígado graso, hígado inflamado, fatiga",
+   "confianza_log": -0.181,
+   "prob_sin_voz": 0.821
+  },
+  {
+   "inicio": 242.9,
+   "fin": 250.9,
+   "texto": "crónica, mal humor, miopatía, debilidad muscular, calambres, esclorosis, múltiple, debilidad",
+   "confianza_log": -0.181,
+   "prob_sin_voz": 0.821
+  },
+  {
+   "inicio": 250.9,
+   "fin": 259.2,
+   "texto": "Osea, artrosis, articular, cáncer de huesos, osteopenia, osteoporosis, retención de líquidos,",
+   "confianza_log": -0.246,
+   "prob_sin_voz": 0.506
+  },
+  {
+   "inicio": 259.2,
+   "fin": 264.8,
+   "texto": "ganglios, infecciones, gota, acné, limpia el sistema linfático por completo.",
+   "confianza_log": -0.246,
+   "prob_sin_voz": 0.506
+  },
+  {
+   "inicio": 264.8,
+   "fin": 270.0,
+   "texto": "Celulas madre, es la mejor creación científica de los últimos años.",
+   "confianza_log": -0.246,
+   "prob_sin_voz": 0.506
+  },
+  {
+   "inicio": 270.0,
+   "fin": 274.0,
+   "texto": "Pruebalo, tendrás resultados increíbles e inmediatos.",
+   "confianza_log": -0.246,
+   "prob_sin_voz": 0.506
+  },
+  {
+   "inicio": 274.0,
+   "fin": 280.6,
+   "texto": "Este producto renueva, repara, regenera y rejuvenese para probar y comprobar.",
+   "confianza_log": -0.325,
+   "prob_sin_voz": 0.672
+  },
+  {
+   "inicio": 280.6,
+   "fin": 285.9,
+   "texto": "Visítanos hoy mismo, estamos ubicados en las siguientes direcciones en Cajabarca.",
+   "confianza_log": -0.325,
+   "prob_sin_voz": 0.672
+  },
+  {
+   "inicio": 285.9,
+   "fin": 289.8,
+   "texto": "Averida Vía de Habitamiento Sur, número 1180,",
+   "confianza_log": -0.325,
+   "prob_sin_voz": 0.672
+  },
+  {
+   "inicio": 289.8,
+   "fin": 292.5,
+   "texto": "Aguilostal, Cielo Azul, Cuarto Piso,",
+   "confianza_log": -0.325,
+   "prob_sin_voz": 0.672
+  },
+  {
+   "inicio": 292.5,
+   "fin": 297.9,
+   "texto": "Habitación 408, Frente a la Universidad Nacional en Guamachuco,",
+   "confianza_log": -0.325,
+   "prob_sin_voz": 0.672
+  },
+  {
+   "inicio": 297.9,
+   "fin": 305.4,
+   "texto": "Quirón Independencia número 1035 San Marcos Quirón Luna 152 a 2 cuadras del",
+   "confianza_log": -0.438,
+   "prob_sin_voz": 0.85
+  },
+  {
+   "inicio": 305.4,
+   "fin": 310.4,
+   "texto": "Mercado y en Cajabamba Quirón Latorre",
+   "confianza_log": -0.438,
+   "prob_sin_voz": 0.85
+  }
+ ]
+}

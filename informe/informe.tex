@@ -1,0 +1,140 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noquoting,es-tabla,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{float} % [H]: la tabla queda exactamente donde se escribe
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{nosep,leftmargin=*}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+% Texto pendiente de completar por la autora (se ve en rojo en el PDF)
+\newcommand{\pendiente}[1]{\textcolor{red}{[#1]}}
+
+\title{\vspace{-1.5cm}Conflictos sociales y radios locales en Cajamarca:\\
+extracción de datos de reportes escaneados y señales en vivo}
+\author{Guerrero Ochoa}
+\date{1 de diciembre de 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.8cm}
+
+\section{Pregunta}
+¿Cómo evolucionaron los conflictos sociales registrados por la Defensoría del Pueblo
+entre agosto de 2025 y julio de 2026, en particular en Cajamarca, y qué espacio les dan
+las radios locales de ese departamento?
+
+\section{Fuentes y extracción}
+\textbf{Defensoría del Pueblo.} Diez reportes mensuales de conflictos sociales
+(N.° 258 a 269; faltan noviembre de 2025 y enero de 2026 en el material del curso),
+de 5 páginas cada uno, entregados como PDF escaneados (imágenes). Se leyeron las 50 páginas
+con PaddleOCR 3.7 (modelos \emph{mobile}, 200 dpi), con una confianza media de lectura
+de 98,3\,\%. De los 80 cuadros, seis aparecen en los diez meses y se convirtieron en
+CSV con una columna \texttt{mes}: conflictos por región, por autoridad competente, por tipo,
+socioambientales por actividad, conflictos nuevos y muertos y heridos. Cada número se ubicó
+en su columna según su posición en la página, y se comparó cada fila TOTAL con la suma de
+sus filas.
+
+\textbf{Radios.} Del catálogo de 348 radios del curso se eligieron 8 de Cajamarca que
+habían respondido en la prueba del 30 de noviembre, una por provincia. Se grabaron
+5 minutos de todas a la vez el 30 de noviembre de 2026 a las 23:57; grabaron 6. Los audios
+se transcribieron con Whisper (\emph{faster-whisper}, modelo \emph{small}) y cada tramo se
+clasificó como noticia, anuncio, música, publicidad, identificación de la radio o ruido.
+Los scripts están en \texttt{scripts/} y los datos en \texttt{datos/}.
+
+\section{Conflictos sociales según la Defensoría}
+\begin{table}[H]
+\centering\small
+\caption{Conflictos sociales registrados por mes (número de casos)}
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Perú} & & & \multicolumn{2}{c}{Cajamarca} \\
+\cmidrule(lr){2-4}\cmidrule(lr){7-8}
+Mes del reporte & Total & Activos & Latentes & Socioamb. (\%) & Minería & Total & Activos \\
+\midrule
+Agosto 2025     & 195 & 148 & 47 & 98 (50,3) & 59 & 6 & 3 \\
+Setiembre 2025  & 199 & 160 & 39 & 98 (49,2) & 60 & 6 & 3 \\
+Octubre 2025    & 197 & 166 & 31 & 97 (49,2) & 60 & 7 & 4 \\
+Diciembre 2025  & 204 & 164 & 40 & 101 (49,5) & 62 & 6 & 3 \\
+Febrero 2026    & 192 & 165 & 27 & 98 (51,0) & 65 & 5 & 2 \\
+Marzo 2026      & 193 & 161 & 32 & 98 (50,8) & 65 & 5 & 2 \\
+Abril 2026      & 190 & 159 & 31 & 97 (51,1) & 64 & 2 & 2 \\
+Mayo 2026       & 195 & 153 & 42 & 98 (50,3) & 64 & 2 & 2 \\
+Junio 2026      & 197 & 151 & 46 & 96 (48,7) & 61 & 2 & 2 \\
+Julio 2026      & 191 & 150 & 41 & 94 (49,2) & 61 & 2 & 2 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}\footnotesize Fuente: Defensoría del Pueblo, cuadros N.° 3, 15/13 y 17/15
+de cada reporte. Elaboración propia a partir de OCR.
+\end{table}
+
+\section{Las radios de Cajamarca}
+\begin{table}[H]
+\centering\small
+\caption{Contenido de 5 minutos de seis radios de Cajamarca (min:s)}
+\begin{tabular}{llrrrrr}
+\toprule
+Radio & Provincia & Grabado & Música & Publicidad & Identificación & Noticias \\
+\midrule
+Bendición Celestial & Cajabamba & 5:09 & 0:30 & 3:56 & 0:43 & 0 \\
+Full Adventistas    & Cajamarca & 5:07 & 5:07 & --   & --   & 0 \\
+Radio Bambamarca    & Hualgayoc & 5:02 & 4:24 & --   & 0:38 & 0 \\
+La Cheverísima      & Jaén      & 5:09 & 5:09\textsuperscript{a} & -- & -- & 0 \\
+La Pequeña Belén    & Celendín  & 5:18 & 5:18 & --   & --   & 0 \\
+Radio Manantial     & Cutervo   & 4:58 & 4:58\textsuperscript{b} & -- & -- & 0 \\
+\midrule
+Radio Paz           & Chota       & \multicolumn{5}{l}{No grabó (el servidor rechaza la conexión)} \\
+La Miel             & San Ignacio & \multicolumn{5}{l}{No grabó (servidor fuera de servicio)} \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}\footnotesize \textsuperscript{a} Sin voz detectada; música instrumental
+probable, no verificada al oído. \textsuperscript{b} Incluye 3:07 de sonido de volumen
+constante que puede ser música o una señal fija. Fuente: grabación propia, 30/11/2026, 23:57.
+\end{table}
+
+\section{Hallazgo}
+A nivel nacional el número de conflictos fue estable (entre 190 y 204 casos) y cerca de la
+mitad fueron socioambientales, con la minería como actividad principal (de 59 a 65 casos).
+En Cajamarca, en cambio, los conflictos bajaron de 6--7 casos en 2025 a 2 desde abril de 2026,
+y los latentes desaparecieron (de 3 a 0). La caída coincide con el mes en que la Defensoría
+cambió el formato del reporte (renumeró cuadros, reordenó columnas y dejó de listar Callao),
+por lo que no puede descartarse que parte del descenso responda a una reclasificación y no a
+una reducción real. En las radios no se encontró ninguna noticia sobre conflictos: en 30
+minutos solo hubo música, publicidad y frases de identificación, por lo que esta muestra no
+permite saber cuánto espacio les dan.
+
+\section{Limitaciones}
+\textbf{Errores corregidos en los datos.}
+\begin{itemize}
+\item El OCR leyó un 0 como la letra O pegada al nombre (``Tacna O'', ``Electoral O'',
+  ``Demarcación territorial O''); se quitó la O y el valor quedó en 0.
+\item Nombres unificados entre meses: ``San Martin'' $\rightarrow$ ``San Martín'' (error de OCR)
+  y ``Multiregional'' $\rightarrow$ ``Multirregional'' (así figura en el PDF de febrero de 2026).
+\item El cuadro por autoridad competente cambia el orden de sus columnas tres veces; cada
+  valor se asignó leyendo el encabezado de su mes.
+\item Se sortearon 10 celdas al azar para compararlas a mano con el escaneado
+  (\texttt{datos/control\_manual/}), pero esa comparación no se realizó; la verificación
+  se limitó a los controles automáticos de sumas, categorías y nombres.
+\end{itemize}
+
+\textbf{Inconsistencias de la fuente, conservadas tal como están impresas.}
+\begin{itemize}
+\item Socioambientales, agosto de 2025: las filas suman 100 y el TOTAL dice 98.
+\item Muertos y heridos, julio de 2026: el TOTAL está vacío, pero un caso registra 7 heridos.
+\item Conflictos nuevos de mayo de 2026: 8 según los reportes de mayo y junio, 4 según el de julio.
+\item En abril y julio de 2026 el cuadro por tipo y el cuadro por autoridad dan cifras distintas
+  para los mismos tipos de conflicto.
+\end{itemize}
+
+\textbf{Radios.} La grabación se hizo a medianoche, cuando no hay noticieros; dos de las ocho
+radios no respondieron; Whisper comete errores en nombres propios y canciones
+(p.\,ej., ``Zelendín''); la clasificación de los tramos la hizo un asistente de IA leyendo las
+transcripciones, no un programa verificado, y los tramos sin voz no se escucharon.
+\end{document}

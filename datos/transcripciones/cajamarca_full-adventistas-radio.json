@@ -1,0 +1,226 @@
+{
+ "audio": "cajamarca_full-adventistas-radio.mp3",
+ "radio": "Full Adventistas Radio",
+ "provincia": "Cajamarca",
+ "duracion_s": 307.2,
+ "idioma": "es",
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 31.2,
+   "texto": "Quien soy yo, señor, en el privilegio de tu amor",
+   "confianza_log": -0.294,
+   "prob_sin_voz": 0.629
+  },
+  {
+   "inicio": 31.2,
+   "fin": 39.6,
+   "texto": "Que me muestras cada día en salir el sol",
+   "confianza_log": -0.294,
+   "prob_sin_voz": 0.629
+  },
+  {
+   "inicio": 39.6,
+   "fin": 53.8,
+   "texto": "Quien soy yo, señor, quien soy yo, Dios",
+   "confianza_log": -0.294,
+   "prob_sin_voz": 0.629
+  },
+  {
+   "inicio": 53.8,
+   "fin": 62.2,
+   "texto": "Para que hayas ofrecido tanto por mí",
+   "confianza_log": -0.294,
+   "prob_sin_voz": 0.629
+  },
+  {
+   "inicio": 62.2,
+   "fin": 68.8,
+   "texto": "A tu hijo para salvarme a mí",
+   "confianza_log": -0.294,
+   "prob_sin_voz": 0.629
+  },
+  {
+   "inicio": 68.8,
+   "fin": 82.2,
+   "texto": "¿Quién soy yo para merecer tu amor?",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.693
+  },
+  {
+   "inicio": 82.2,
+   "fin": 86.8,
+   "texto": "Y me señor, ¿qué es lo que ves en mí?",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.693
+  },
+  {
+   "inicio": 86.8,
+   "fin": 90.3,
+   "texto": "Que me cuides, me abrazo",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.693
+  },
+  {
+   "inicio": 90.3,
+   "fin": 93.3,
+   "texto": "Si estás cerca de mí",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.693
+  },
+  {
+   "inicio": 93.3,
+   "fin": 103.2,
+   "texto": "Y me señor, ¿qué puedo hacer por ti?",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.693
+  },
+  {
+   "inicio": 103.2,
+   "fin": 108.2,
+   "texto": "No tengo mucho para dar, pero lo que tengo",
+   "confianza_log": -0.265,
+   "prob_sin_voz": 0.693
+  },
+  {
+   "inicio": 108.2,
+   "fin": 123.3,
+   "texto": "Mi entregua a ti, mi voz de ala, mi ser te exaltará, te doy alma y corazón.",
+   "confianza_log": -0.429,
+   "prob_sin_voz": 0.82
+  },
+  {
+   "inicio": 123.3,
+   "fin": 177.2,
+   "texto": "Soy yo Señor, regio de tu amor, muestras cada día al salir el sol.",
+   "confianza_log": -0.429,
+   "prob_sin_voz": 0.82
+  },
+  {
+   "inicio": 177.2,
+   "fin": 184.6,
+   "texto": "¿Quién soy yo, señor?",
+   "confianza_log": -0.307,
+   "prob_sin_voz": 0.304
+  },
+  {
+   "inicio": 184.6,
+   "fin": 186.7,
+   "texto": "¿Quién soy yo, Dios?",
+   "confianza_log": -0.307,
+   "prob_sin_voz": 0.304
+  },
+  {
+   "inicio": 186.7,
+   "fin": 196.5,
+   "texto": "¿Para qué hayas ofrecido tanto por mí?",
+   "confianza_log": -0.307,
+   "prob_sin_voz": 0.304
+  },
+  {
+   "inicio": 196.5,
+   "fin": 203.0,
+   "texto": "¿Quién me este a tu hijo para salvarme a mí?",
+   "confianza_log": -0.307,
+   "prob_sin_voz": 0.304
+  },
+  {
+   "inicio": 203.0,
+   "fin": 208.3,
+   "texto": "¿Quién soy yo para merecer tu amor?",
+   "confianza_log": -0.307,
+   "prob_sin_voz": 0.304
+  },
+  {
+   "inicio": 208.3,
+   "fin": 221.3,
+   "texto": "Es Señor, que es lo que ves en mí",
+   "confianza_log": -0.307,
+   "prob_sin_voz": 0.304
+  },
+  {
+   "inicio": 221.3,
+   "fin": 226.0,
+   "texto": "Que me cuides, me abrazas y está cerca de mí",
+   "confianza_log": -0.333,
+   "prob_sin_voz": 0.032
+  },
+  {
+   "inicio": 226.0,
+   "fin": 235.8,
+   "texto": "Y me seño que puedo hacer",
+   "confianza_log": -0.333,
+   "prob_sin_voz": 0.032
+  },
+  {
+   "inicio": 235.8,
+   "fin": 240.6,
+   "texto": "Lo tengo mucho para dar, pero lo que tengo",
+   "confianza_log": -0.333,
+   "prob_sin_voz": 0.032
+  },
+  {
+   "inicio": 240.6,
+   "fin": 247.1,
+   "texto": "Lo entrego a ti, mi voz te alabará",
+   "confianza_log": -0.333,
+   "prob_sin_voz": 0.032
+  },
+  {
+   "inicio": 247.1,
+   "fin": 255.7,
+   "texto": "Mi ser te exaltará, te doy alma y corazón",
+   "confianza_log": -0.333,
+   "prob_sin_voz": 0.032
+  },
+  {
+   "inicio": 255.7,
+   "fin": 267.0,
+   "texto": "Es Señor, que es lo que ves en mi",
+   "confianza_log": -0.346,
+   "prob_sin_voz": 0.428
+  },
+  {
+   "inicio": 267.0,
+   "fin": 277.4,
+   "texto": "Que me cuides mi obra, si esta cerca de mi",
+   "confianza_log": -0.346,
+   "prob_sin_voz": 0.428
+  },
+  {
+   "inicio": 277.4,
+   "fin": 285.4,
+   "texto": "Es Señor, que puedo hacer mucho para dar",
+   "confianza_log": -0.346,
+   "prob_sin_voz": 0.428
+  },
+  {
+   "inicio": 285.4,
+   "fin": 290.5,
+   "texto": "Pero lo que tengo, lo entrego a ti",
+   "confianza_log": -0.346,
+   "prob_sin_voz": 0.428
+  },
+  {
+   "inicio": 290.5,
+   "fin": 298.5,
+   "texto": "Mi voz ya lavará, mi ser te exaltará",
+   "confianza_log": -0.346,
+   "prob_sin_voz": 0.428
+  },
+  {
+   "inicio": 298.5,
+   "fin": 303.9,
+   "texto": "Te doy alma y corazón",
+   "confianza_log": -0.346,
+   "prob_sin_voz": 0.428
+  },
+  {
+   "inicio": 303.9,
+   "fin": 307.1,
+   "texto": "Mi Bosnia",
+   "confianza_log": -0.853,
+   "prob_sin_voz": 0.537
+  }
+ ]
+}

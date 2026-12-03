@@ -1,0 +1,128 @@
+{
+ "audio": "cajamarca_radio-la-pequena-belen.mp3",
+ "radio": "Radio La Pequeña Belén",
+ "provincia": "Celendin",
+ "duracion_s": 318.5,
+ "idioma": "es",
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 7.9,
+   "texto": "Hoy les espero sin más afán",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 7.9,
+   "fin": 13.1,
+   "texto": "Que Jesús vendrá",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 13.1,
+   "fin": 17.3,
+   "texto": "El bien no tarda",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 17.3,
+   "fin": 23.2,
+   "texto": "El arte, el cielo, el rey",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 23.2,
+   "fin": 30.9,
+   "texto": "Ertat y pecado",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 30.9,
+   "fin": 76.1,
+   "texto": "¿Sabes cuándo al cielo irá?",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 76.1,
+   "fin": 86.0,
+   "texto": "Pues Cristo ya le más el que rechaz aquí",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 86.0,
+   "fin": 97.8,
+   "texto": "Asigrándolo",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 97.8,
+   "fin": 104.2,
+   "texto": "Que del sur vendrá",
+   "confianza_log": -0.451,
+   "prob_sin_voz": 0.519
+  },
+  {
+   "inicio": 104.2,
+   "fin": 115.5,
+   "texto": "Los blancos también desvendrán, rodeando la mes",
+   "confianza_log": -0.723,
+   "prob_sin_voz": 0.08
+  },
+  {
+   "inicio": 115.5,
+   "fin": 122.7,
+   "texto": "Cristo se ossará",
+   "confianza_log": -0.723,
+   "prob_sin_voz": 0.08
+  },
+  {
+   "inicio": 122.7,
+   "fin": 142.2,
+   "texto": "¡Torizas!",
+   "confianza_log": -0.723,
+   "prob_sin_voz": 0.08
+  },
+  {
+   "inicio": 142.2,
+   "fin": 147.6,
+   "texto": "Porque Dios tiene un propósito para tu vida",
+   "confianza_log": -0.723,
+   "prob_sin_voz": 0.08
+  },
+  {
+   "inicio": 147.6,
+   "fin": 150.6,
+   "texto": "¡Ah, y bendición!",
+   "confianza_log": -0.723,
+   "prob_sin_voz": 0.08
+  },
+  {
+   "inicio": 150.6,
+   "fin": 183.0,
+   "texto": "¡A mí me grasas tú!",
+   "confianza_log": -0.723,
+   "prob_sin_voz": 0.08
+  },
+  {
+   "inicio": 183.0,
+   "fin": 189.9,
+   "texto": "¡Y cual ballena está!",
+   "confianza_log": -0.723,
+   "prob_sin_voz": 0.08
+  },
+  {
+   "inicio": 189.9,
+   "fin": 194.5,
+   "texto": "¡Y qué hora!",
+   "confianza_log": -0.723,
+   "prob_sin_voz": 0.08
+  }
+ ]
+}

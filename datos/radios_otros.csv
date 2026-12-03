@@ -1,0 +1,13 @@
+﻿radio,provincia,minuto_inicio,minuto_fin,tipo,detalle,cita_literal,certeza
+Bendicion Celestial-rbc,Cajabamba,00:00,00:30,música,Tramo sin voz detectada; sonido tonal continuo,,probable (sin escuchar)
+Bendicion Celestial-rbc,Cajabamba,00:30,01:13,identificación de la radio,Frases de identificación de la emisora (104.1 FM),"RBC, una radio diferente.",alta
+Bendicion Celestial-rbc,Cajabamba,01:13,05:09,publicidad,"Aviso comercial de productos ""Genvital"" (células madre) con direcciones en Cajamarca, Celendín, San Marcos, Cajabamba y Huamachuco","Atención Cajamarca, la tecnología en medicina natural ya llegó a nuestra región directamente desde Ecuador.",alta
+Full Adventistas Radio,Cajamarca,00:00,05:07,música,"Canción religiosa (""¿Quién soy yo, Señor?"") durante toda la grabación","¿Quién soy yo para merecer tu amor?",alta
+Radio Bambamarca,Hualgayoc,00:00,00:47,música,"Canción (""amores a mí me sobran"")","Amores a mí me sobran, tal vez no es jamás",alta
+Radio Bambamarca,Hualgayoc,00:47,01:25,identificación de la radio,Mensaje de autopromoción de la emisora,"Gracias por ubicarnos nuevamente como la número uno",alta
+Radio Bambamarca,Hualgayoc,01:25,05:02,música,Tramo sin voz detectada; sonido tonal continuo,,probable (sin escuchar)
+Radio La Cheverísima,Jaen,00:00,05:09,música,Toda la grabación sin voz detectada; sonido tonal continuo (posible música instrumental),,probable (sin escuchar)
+Radio La Pequeña Belén,Celendin,00:00,03:14,música,"Canto religioso; a 02:22 hay una frase que puede ser locución o parte de la canción","Porque Dios tiene un propósito para tu vida",media
+Radio La Pequeña Belén,Celendin,03:14,05:18,música,Tramo sin voz detectada; sonido tonal continuo,,probable (sin escuchar)
+Radio Manantial - Cutervo 91.9 FM,Cutervo,00:00,01:51,música,Canción con letra religiosa,"Te fiel, a mí hacerte fiel",media
+Radio Manantial - Cutervo 91.9 FM,Cutervo,01:51,04:58,música o señal continua,Tramo sin voz con volumen casi constante; no se distingue si es música instrumental o una señal fija,,baja (escuchar para confirmar)

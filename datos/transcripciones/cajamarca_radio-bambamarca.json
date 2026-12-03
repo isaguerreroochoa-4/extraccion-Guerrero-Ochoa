@@ -1,0 +1,79 @@
+{
+ "audio": "cajamarca_radio-bambamarca.aac",
+ "radio": "Radio Bambamarca",
+ "provincia": "Hualgayoc",
+ "duracion_s": 302.1,
+ "idioma": "es",
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 5.1,
+   "texto": "No me importa más, amores a mí me sobran, tal vez no me vas jamás",
+   "confianza_log": -0.337,
+   "prob_sin_voz": 0.685
+  },
+  {
+   "inicio": 5.1,
+   "fin": 16.8,
+   "texto": "Ahora pues que aquí quiera, pues a mí me sobran",
+   "confianza_log": -0.337,
+   "prob_sin_voz": 0.685
+  },
+  {
+   "inicio": 16.8,
+   "fin": 30.9,
+   "texto": "Ya no me importa nada",
+   "confianza_log": -0.337,
+   "prob_sin_voz": 0.685
+  },
+  {
+   "inicio": 30.9,
+   "fin": 38.1,
+   "texto": "Amores a mí me sobran, tal vez que aquí quiera, por tan más",
+   "confianza_log": -0.337,
+   "prob_sin_voz": 0.685
+  },
+  {
+   "inicio": 38.1,
+   "fin": 43.7,
+   "texto": "Amores a mí me sobran, tal vez no es jamás",
+   "confianza_log": -0.337,
+   "prob_sin_voz": 0.685
+  },
+  {
+   "inicio": 43.7,
+   "fin": 47.7,
+   "texto": "Baila, baila, odar y guilzo, bravo, porlaja",
+   "confianza_log": -0.337,
+   "prob_sin_voz": 0.685
+  },
+  {
+   "inicio": 47.7,
+   "fin": 70.0,
+   "texto": "Gracias por ubicarnos nuevamente como la número uno",
+   "confianza_log": -0.337,
+   "prob_sin_voz": 0.685
+  },
+  {
+   "inicio": 70.0,
+   "fin": 74.6,
+   "texto": "en preferencia total, ahora reafirmamos nuestro compromiso",
+   "confianza_log": -0.337,
+   "prob_sin_voz": 0.685
+  },
+  {
+   "inicio": 74.6,
+   "fin": 81.0,
+   "texto": "para seguir trabajando y brindándoles alegría y mucha diversión y continúa respondiendo",
+   "confianza_log": -0.47,
+   "prob_sin_voz": 0.632
+  },
+  {
+   "inicio": 81.0,
+   "fin": 85.2,
+   "texto": "yo escucho Radio Mamba América, frecuencias, líder",
+   "confianza_log": -0.47,
+   "prob_sin_voz": 0.632
+  }
+ ]
+}

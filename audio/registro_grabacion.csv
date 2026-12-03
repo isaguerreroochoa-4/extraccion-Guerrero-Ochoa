@@ -1,0 +1,10 @@
+﻿inicio,medio,provincia,grabo,segundos_audio,bytes,conexiones,archivo,ultimo_error,stream
+2026-11-30 23:57:17,Full Adventistas Radio,Cajamarca,si,307.2,2457600,1,cajamarca_full-adventistas-radio.mp3,,https://server2.ejeserver.com:8457/autodj
+2026-11-30 23:57:17,Bendicion Celestial-rbc,Cajabamba,si,308.6,1851392,1,cajamarca_bendicion-celestial-rbc.aac,,https://stream.zeno.fm/g7c4xevmxy8uv
+2026-11-30 23:57:17,Radio La Pequeña Belén,Celendin,si,318.5,5095424,1,cajamarca_radio-la-pequena-belen.mp3,,https://stream.zeno.fm/ynfxqcqdkzzuv
+2026-11-30 23:57:17,Radio Paz,Chota,no,0.0,0,0,,HTTPError: HTTP Error 401: Unauthorized,https://panelautodj.innovatestream.pe:10939/stream
+2026-11-30 23:57:17,Radio Manantial - Cutervo 91.9 FM,Cutervo,si,298.2,2818048,1,cajamarca_radio-manantial-cutervo-91-9-fm.ogg,,https://live.manantialradio.com/manantial
+2026-11-30 23:57:17,Radio Bambamarca,Hualgayoc,si,302.1,4833280,1,cajamarca_radio-bambamarca.aac,,https://envivo.top:8443/lider
+2026-11-30 23:57:17,Radio La Cheverísima,Jaen,si,308.6,7405568,1,cajamarca_radio-la-cheverisima.mp3,,https://sp.onliveperu.com/8114/stream/;type=mp3
+2026-11-30 23:57:17,Radio La Miel San Ignacio,San Ignacio,no,0.0,0,0,,"BadStatusLine: ICY 401 Service Unavailable
+",http://uk7freenew.listen2myradio.com:9027/;
